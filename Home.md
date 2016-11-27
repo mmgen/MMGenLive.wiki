@@ -1,1 +1,1 @@
-Welcome to the MMGenLive wiki!
+* [MMGenLive internal documentation](MMGenLive-internal-documentation)
