@@ -1,4 +1,4 @@
-## The MMGenLive Installation
+## Using Your MMGenLive Installation
 
 ### The terminal
 
@@ -62,7 +62,7 @@ scripts in the pager or text editor to examine the underlying commands they run.
 `Ctrl-C` aborts a running command.  One that stubbornly refuses to stop may be
 terminated with `Ctrl-\`
 
-### Running an online Bitcoin daemon (full node)
+### Running a full node node with an existing blockchain or partition
 
 *NOTE: setting up and starting a full Bitcoin node is now handled automatically
 by the scripts* `mmlive-node-setup` *and* `mmlive-node-start`, *so most can skip the
