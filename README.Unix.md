@@ -1,7 +1,7 @@
 ## Unix/Linux Command Help
 
-***NOTE: Most MMGenLive users can probably skip reading this document.  It's
-provided for informational purposes only.***
+***NOTE: This document is provided for reference only and doesn’t need to be
+read from start to finish.***
 
 MMGen is a suite of scripts run from the command line.  Since some users may be
 unfamiliar with the Unix shell or command-line environments in general, this
@@ -10,11 +10,11 @@ document provides an introduction to the basics:
 ### The command line (the shell, bash)
 
 Commands are typed in the terminal at the `$` prompt (or the `#` prompt for the
-superuser shell), followed by ENTER.  Multiple commands can be combined on one
+superuser shell), followed by `ENTER`.  Multiple commands can be combined on one
 line by using the semicolon.  For example, `ls; date` will print out a directory
 listing followed by the current time.
 
-Commands may be repeated by using the UP ARROW.  Previously typed commands (the
+Commands may be repeated by using the Up Arrow.  Previously typed commands (the
 command history) can also be searched by typing `Ctrl-R`.
 
 Command names and filenames need not be typed in full.  Just type the first few
