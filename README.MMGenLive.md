@@ -18,7 +18,7 @@ prefixing them with `sudo`.
 The terminal’s text and background color, as well as its default size, may be
 customized by (carefully) editing variables in the file `scripts/term/vars.sh`.
 
-### The mmlive administrative commands:
+### The mmlive administrative commands
 
 The following commands make administrative tasks on your MMGenLive system
 easier.  To access these commands, type `mml<TAB>` at the command prompt and
@@ -106,7 +106,7 @@ with `cd /mnt/mydisk` and issue the command
 to locate the Bitcoin Core data directory on the partition, if it exists.  If
 there is no existing datadir, then just create one of your choosing at any
 location using the command `mkdir`.  Now `cd` to the datadir you’ve located or
-created, and issue the command:
+created, and issue the command
 
 		sudo find -exec chown mmgen.mmgen {} \;
 

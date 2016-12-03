@@ -5,3 +5,4 @@ installation.
 * [README.fullnode](README.fullnode)
 * [doc/README.MMGenLive](README.MMGenLive)
 * [doc/README.Unix](README.Unix)
+* [doc/README.Vim](README.Vim)

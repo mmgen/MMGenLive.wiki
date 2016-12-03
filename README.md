@@ -28,11 +28,12 @@ tracking/transacting wallet with a full or pruned blockchain.
 
 ### Documentation
 
-  * Type `less doc/README.Unix` for help using the Unix command line.
   * Type `less doc/README.MMGenLive` for help with this MMGenLive installation.
   * Type `less doc/Getting-Started-with-MMGen` for a primer on the MMGen wallet.
     (If this is an older version of MMGenLive, you might find more up-to-date
     versions of these files in the source repositories listed below.)
+  * Type `less doc/README.Unix` for help using the Unix command line.
+  * Type `less doc/README.Vim` for help using the Vim editor.
 
 ### Online Resources
 

@@ -1,7 +1,7 @@
-## Unix/Linux Command Help
+## Unix/Linux Command-Line Basics
 
-***NOTE: This document is provided for reference only and doesn’t need to be
-read from start to finish.***
+***NOTE: This document is provided primarily for reference; it doesn’t need to
+be read in its entirety.***
 
 MMGen is a suite of scripts run from the command line.  Since some users may be
 unfamiliar with the Unix shell or command-line environments in general, this
@@ -73,7 +73,7 @@ Type `less <filename>` to view a file.  Exit the pager with `q`.
 | man cp        | view the documentation (manual page) for the `cp` command    |
 |                 |                                                            |
 | su              | become the superuser (root)                                |
-| sudo [command]  | execute a command with superuser (root) privileges         |
+| sudo `<command>`  | execute a command with superuser (root) privileges         |
 | whoami          | show your user name                                        |
 | sudo whoami     | show the superuser’s user name                             |
 |                 |                                                            |
@@ -89,15 +89,13 @@ you must prefix them with `sudo`.
 | apt-get update            | update the package lists from the Ubuntu or Debian repository |
 | apt-get upgrade           | upgrade your system after updating the package lists |
 | apt-cache search `<name>` | search for a package by name                     |
-| apt-get install [package] | install package [package] on your system         |
+| apt-get install `<pkg>`   | install package `<pkg>` on your system           |
 | apt-get install firefox   | install a popular web browser, for example       |
 
 If you haven’t done so recently, you should update and upgrade before running
 `apt-get install`.
 
-### Advanced topics
-
-#### The command-line prompt explained
+### The command-line prompt explained
 
 The prompt `mmgen@MMGenLive:~$` means “user mmgen on computer MMGenLive in the
 user’s home directory `~` (`/home/mmgen`) with user privileges (`$`)”.
@@ -114,34 +112,3 @@ create, delete and alter files in the temporary (`/tmp`) directory.
 The superuser can delete or alter any file on the system, so typing commands as
 superuser can be dangerous.  For example, the command `rm -rf /` typed as
 superuser will destroy your system, deleting all its files.
-
-#### Using the Vim editor
-
-Type `vim <filename>` to edit a file with the advanced file editor Vim or
-double-click the Vim desktop icon.
-
-Vim is a mode-based editor, meaning that keys function differently depending on
-which mode you’re in.  Vim starts up in command mode (also known as ’normal’
-mode).  Commands in this mode are single-key mnemonics.  For example, `e` moves
-the cursor to the end of the word, `b` moves the cursor to the beginning, and
-`w` moves from word to word.  `yy` copies, or ’yanks’ a line of text, `dd`
-deletes a line, and `p` pastes whatever’s been last deleted or copied.
-
-To enter text insertion mode, type `i`.  When you’ve finished entering your
-text, hit the `ESC` key to return to command mode.  Here you can undo any changes
-with the command `u` if you wish, and redo them again with `Ctrl-R`.
-
-To write your edited file to disk, you must enter yet another mode, command-
-line mode.  This is accomplished by typing `:`.  Here you type commands just as
-you would on the Unix command line, hitting `ENTER` after each command.  To write
-your file, for example, type `write`; to quit the editor, type `quit`.  These
-commands can be abbreviated to `w` and `q` respectively.
-
-Just as with insertion mode, hitting `ESC` in command-line mode returns you to
-Vim’s ’normal’ mode state.  Hitting `ENTER` also does the same thing, which means
-you must type `:` again to re-enter command-line mode after each command.
-
-Search mode resembles command-line mode but is entered by typing `/`.  Here you
-type your search word or phrase followed by `ENTER`.
-
-For complete help on all aspects of Vim, type `help` in Vim’s command-line mode.
