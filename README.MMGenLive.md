@@ -18,7 +18,14 @@ prefixing them with `sudo`.
 The terminal’s text and background color, as well as its default size, may be
 customized by (carefully) editing variables in the file `scripts/term/vars.sh`.
 
-### The mmlive administrative commands
+### Upgrading your system automatically
+
+MMGenLive is upgraded regularly with revisions that fix bugs or introduce new
+features.  To keep your system up to date with the latest revisions, just type
+`mmlive-upgrade` from time to time.  The upgrade process is automated, requiring
+little or often no user interaction.
+
+### The mmlive- administrative commands
 
 The following commands make administrative tasks on your MMGenLive system
 easier.  To access these commands, type `mml<TAB>` at the command prompt and
