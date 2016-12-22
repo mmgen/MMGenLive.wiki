@@ -31,19 +31,20 @@ The following commands make administrative tasks on your MMGenLive system
 easier.  To access these commands, type `mml<TAB>` at the command prompt and
 use autocompletion to finish typing the command name.
 
-| Command                     | Description                            |
-|-----------------------------|----------------------------------------|
-| mmlive-disk-passwd-add      | add a disk password                    |
-| mmlive-disk-passwd-remove   | remove a disk password                 |
-| mmlive-user-passwd-chg      | change the login password              |
-| mmlive-autologin-disable    | disable autologin at bootup            |
-| mmlive-autologin-enable     | re-enable autologin at bootup          |
-| mmlive-networking-enable    | enable networking (wired or wireless)  |
-| mmlive-networking-disable   | disable networking (wired or wireless) |
-| mmlive-wifi-enable          | enable (unblock) wireless networking   |
-| mmlive-wifi-disable         | disable (block) wireless networking    |
-| mmlive-bluetooth-enable     | enable (unblock) bluetooth             |
-| mmlive-bluetooth-disable    | disable (block) bluetooth              |
+| Command                     | Description                              |
+|-----------------------------|------------------------------------------|
+| mmlive-disk-passwd-add      | add a disk password                      |
+| mmlive-disk-passwd-remove   | remove a disk password                   |
+| mmlive-user-passwd-chg      | change the login password                |
+| mmlive-autologin-disable    | disable autologin at bootup              |
+| mmlive-autologin-enable     | re-enable autologin at bootup            |
+| mmlive-networking-enable    | enable networking (wired or wireless)    |
+| mmlive-networking-disable   | disable networking (wired or wireless)   |
+| mmlive-wifi-enable          | enable (unblock) wireless networking     |
+| mmlive-wifi-disable         | disable (block) wireless networking      |
+| mmlive-bluetooth-enable     | enable (unblock) bluetooth               |
+| mmlive-bluetooth-disable    | disable (block) bluetooth                |
+| mmlive-expand-partition     | make whole USB stick available to system |
 
 For more detailed help on each command, type `<command name> -h`.  For example,
 `mmlive-disk-passwd-add -h` will print usage information for the
