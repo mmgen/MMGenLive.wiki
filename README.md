@@ -7,9 +7,9 @@ image can be found at the [MMGenLive project page][1]
 ### MMGenLive gives you, out of the box:
 
   * A minimal but fully upgradeable and configurable Ubuntu Linux system
-    on a USB stick (the system currently occupies 1.2GB of disk space)
-  * Full disk encryption, read/write filesystem
-  * Bitcoin Core, and the MMGen wallet system preinstalled
+    on a USB stick (the system currently occupies 1.3GB of disk space)
+  * Full disk encryption and read/write filesystem
+  * Bitcoin Core, MMGen wallet system and helper programs preinstalled
   * Administrative scripts to make setup and configuration easy
 
 MMGenLive can be used both as an offline signing wallet and as an online
