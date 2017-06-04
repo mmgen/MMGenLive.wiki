@@ -15,9 +15,6 @@ privileges, such as `apt-get update`. You can upgrade yourself to superuser with
 the command `su`.  Superuser commands may also be run in the user shell (`$`) by
 prefixing them with `sudo`.
 
-The terminal’s text and background color, as well as its default size, may be
-customized by (carefully) editing variables in the file `scripts/term/vars.sh`.
-
 ### Upgrading your system automatically
 
 MMGenLive is upgraded regularly with revisions that fix bugs or introduce new

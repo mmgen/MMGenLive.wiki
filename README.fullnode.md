@@ -5,24 +5,13 @@
 To set up a full node using the automated script, you need a hard drive of at
 least 300 GB capacity installed on or attached to your computer.  The disk will
 be reformatted and repartitioned.  Any existing data on it will be lost.
-
-(If you’d prefer use an existing partition rather than reformat your disk, refer
-to the instructions in `doc/README.MMGenLive`.)
-
-A boot partition will be added to the disk, allowing you to use it as a system
-disk as well as for storing the blockchain.
-
 If you have more than one >300GB disk installed, you’ll be prompted to choose
 which one you want to use.
 
-Execute the following command to perform the setup:
+(If you’d prefer use a blockchain on an existing partition rather than reformat
+your disk, refer to the instructions in `doc/README.MMGenLive`.)
 
-        mmlive-node-setup
-
-### Running the node
-
-After setup is finished, enable networking and ensure you’re connected to the
-Internet:
+First enable networking and ensure you’re connected to the Internet:
 
         mmlive-networking-enable
         ping bitcoin.org (exit with Ctrl-C)
@@ -31,7 +20,25 @@ MMGenLive relies on NetworkManager, which should work in most situations.
 Setting up more advanced network configurations such as VPNs, PPPoE or tunnels
 is beyond the scope of this introduction.
 
-Now you can start your node:
+Now upgrade the system with the latest changes from the Github repository:
+
+        mmlive-upgrade
+
+Execute the following command to set up the node for use with a blockchain on
+the hard drive:
+
+        mmlive-node-setup
+
+You may optionally install not only the blockchain but the MMGenLive system
+itself on the hard drive.  This is highly recommended, as it improves
+performance, reduces power consumption and frees up your USB stick.  If you
+choose not to do this now, you can always do it later by running:
+
+        mmlive-node-setup -d
+
+### Running the node
+
+Now start your node:
 
         mmlive-node-start
 
@@ -53,9 +60,9 @@ the command:
 If you’d prefer to run your node exclusively as a Tor hidden service, then first
 start Tor:
 
-        sudo systemctl start tor
+        mmlive-tor-start
 
-and then start your node with the `-T` switch:
+Then start your node with the `-T` switch:
 
         mmlive-node-start -T
 
@@ -65,8 +72,8 @@ list of known onion nodes one by one until it succeeds:
 
         mmlive-onion-nodes-add
 
-In the unlikely event you still have no connections, you’ll have to search the
-Internet or inquire on Bitcoin forums for working onion nodes.  Once you’ve
-obtained one, add it to the command line like this:
+If you still have no connections, you’ll have to search the Internet or inquire
+on Bitcoin forums for working onion nodes.  Once you’ve obtained one, add it to
+the command line like this:
 
         mmlive-node-start -T -s <working onion node>
