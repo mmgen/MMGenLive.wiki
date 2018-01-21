@@ -20,52 +20,83 @@ prefixing them with `sudo`.
 MMGenLive is upgraded regularly with revisions that fix bugs or introduce new
 features.  To keep your system up to date with the latest revisions, just type
 `mmlive-upgrade` from time to time.  The upgrade process is automated, requiring
-little or often no user interaction.
+little or often no user interaction.  Upgrading via Tor is also supported.  Type
+`mmlive-upgrade -h` for details.
+
+### Installing/upgrading your coin daemon
+
+Use the `mmlive-daemon-upgrade` utility to install your coin daemon or upgrade
+it to the latest MMGen-recommended version.  The installation/upgrade process is
+completely automated.  Currently, daemons for BTC, BCH and LTC are supported.
+Type `mmlive-daemon-upgrade -h` for usage details.
 
 ### The mmlive- administrative commands
 
-The following commands make administrative tasks on your MMGenLive system
-easier.  To access these commands, type `mml<TAB>` at the command prompt and
-use autocompletion to finish typing the command name.
+The following commands perform administrative tasks on your MMGenLive system.
+To access them, type `mml<TAB>` at the command prompt and use autocompletion to
+finish entering the command name.
 
 | Command                     | Description                              |
-|-----------------------------|------------------------------------------|
-| mmlive-disk-passwd-add      | add a disk password                      |
-| mmlive-disk-passwd-remove   | remove a disk password                   |
-| mmlive-user-passwd-chg      | change the login password                |
-| mmlive-autologin-disable    | disable autologin at bootup              |
-| mmlive-autologin-enable     | re-enable autologin at bootup            |
-| mmlive-networking-enable    | enable networking (wired or wireless)    |
-| mmlive-networking-disable   | disable networking (wired or wireless)   |
-| mmlive-wifi-enable          | enable (unblock) wireless networking     |
-| mmlive-wifi-disable         | disable (block) wireless networking      |
-| mmlive-bluetooth-enable     | enable (unblock) bluetooth               |
-| mmlive-bluetooth-disable    | disable (block) bluetooth                |
-| mmlive-expand-partition     | make whole USB stick available to system |
+|:----------------------------|:-----------------------------------------|
+| `mmlive-disk-passwd-add`    | add a disk password                      |
+| `mmlive-disk-passwd-remove` | remove a disk password                   |
+| `mmlive-user-passwd-chg`    | change the login password                |
+| `mmlive-autologin-disable`  | disable autologin at bootup              |
+| `mmlive-autologin-enable`   | re-enable autologin at bootup            |
+| `mmlive-networking-enable`  | enable networking (wired or wireless)    |
+| `mmlive-networking-disable` | disable networking (wired or wireless)   |
+| `mmlive-wifi-enable`        | enable (unblock) wireless networking     |
+| `mmlive-wifi-disable`       | disable (block) wireless networking      |
+| `mmlive-bluetooth-enable`   | enable (unblock) bluetooth               |
+| `mmlive-bluetooth-disable`  | disable (block) bluetooth                |
+| `mmlive-expand-partition`   | make whole USB stick available to system |
 
-For more detailed help on each command, type `<command name> -h`.  For example,
-`mmlive-disk-passwd-add -h` will print usage information for the
-`mmlive-disk-passwd-add` command.
+To obtain more detailed help on any command, invoke it with the `-h` switch.
 
 For security considerations, networking, wifi and bluetooth are disabled by
 default.  Use the respective commands above to enable them.
 
-NOTE: the network-related scripts are a work in progress and are not guaranteed
-to work at the time of this writing.
+The following are also available:
 
-The following convenience commands are also available:
+| Command                   | Description                                   |
+|:--------------------------|:----------------------------------------------|
+| `mmlive-node-start`       | start the Bitcoin Core daemon in online mode  |
+| `mmlive-node-start -o`    | start the Bitcoin Core daemon in offline mode |
+| `mmlive-node-start -c bch`| start the Bcash (Bitcoin ABC) daemon          |
+| `mmlive-node-start -c ltc`| start the Litecoin daemon                     |
+| `mmlive-node-start -T`    | start daemon as a non-listening Tor node      |
+| `mmlive-node-start -O`    | start daemon as a Tor onion node              |
+| `mmlive-node-stop`        | stop a running Bitcoin Core daemon            |
+| `mmlive-node-stop -c ltc` | stop a running Litecoin daemon                |
+| `mmlive-tor-start`        | start Tor on the system                       |
+| `mmlive-tor-stop`         | stop Tor                                      |
+| `mmgen-test`              | test the MMGen installation                   |
 
-| Command                 | Description                                   |
-|-------------------------|-----------------------------------------------|
-| mmlive-node-start       | start the Bitcoin Core daemon in online mode  |
-| mmlive-node-start -o    | start the Bitcoin Core daemon in offline mode |
-| mmgen-test              | test the MMGen installation                   |
-
-All of the aforementioned commands are bash shell scripts.  You may view the
-scripts in the pager or text editor to examine the underlying commands they run.
+All of the aforementioned commands are bash shell scripts located in your `bin`
+directory.  You may view the scripts in the pager or text editor to examine the
+underlying commands they run.
 
 `Ctrl-C` aborts a running command.  One that stubbornly refuses to stop may be
 terminated with `Ctrl-\`
+
+### The mmnode- informational commands
+
+These commands are used to display information about a running node.  For more
+detailed usage information, invoke them with the `--help` and `--longhelp`
+options.
+
+| Command                     | Description                                   |
+|:----------------------------|:----------------------------------------------|
+| `mmnode-blocks-info`        | print information on the last block           |
+| `mmnode-blocks-info -c bch` | same, for a BCH node                          |
+| `mmnode-blocks-info -m`     | same, with miner info                         |
+| `mmnode-blocks-info +20`    | same, for the last 20 blocks                  |
+| `mmnode-blocks-info 12345`  | same, for block 12345                         |
+| `mmnode-blocks-info 500-510`| same, for a range of blocks                   |
+| `mmnode-netrate`            | display realtime network activity             |
+| `mmnode-netrate -c ltc`     | same, for an LTC node                         |
+| `mmnode-peerblocks`         | display realtime peer and block download info |
+| `mmnode-peerblocks -c bch`  | same, for a BCH node                          |
 
 ### Running a full node node with an existing blockchain or partition
 
