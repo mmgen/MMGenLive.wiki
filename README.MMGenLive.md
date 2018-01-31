@@ -25,10 +25,10 @@ little or often no user interaction.  Upgrading via Tor is also supported.  Type
 
 ### Installing/upgrading your coin daemon
 
-Use the `mmlive-daemon-upgrade` utility to install your coin daemon or upgrade
-it to the latest MMGen-recommended version.  The installation/upgrade process is
-completely automated.  Currently, daemons for BTC, BCH and LTC are supported.
-Type `mmlive-daemon-upgrade -h` for usage details.
+Use the `mmlive-daemon-upgrade` utility to automatically install a coin daemon
+or upgrade it to the latest version maintained by the MMGen project.  The
+utility currently supports the Bitcoin Core (BTC), Bitcoin ABC (BCH) and
+Litecoin Core (LTC) daemons.  Type `mmlive-daemon-upgrade -h` for usage details.
 
 ### The mmlive- administrative commands
 
@@ -88,15 +88,15 @@ options.
 | Command                     | Description                                   |
 |:----------------------------|:----------------------------------------------|
 | `mmnode-blocks-info`        | print information on the last block           |
-| `mmnode-blocks-info -c bch` | same, for a BCH node                          |
+| `mmnode-blocks-info -c bch` | same, for a Bcash node                        |
 | `mmnode-blocks-info -m`     | same, with miner info                         |
 | `mmnode-blocks-info +20`    | same, for the last 20 blocks                  |
 | `mmnode-blocks-info 12345`  | same, for block 12345                         |
 | `mmnode-blocks-info 500-510`| same, for a range of blocks                   |
 | `mmnode-netrate`            | display realtime network activity             |
-| `mmnode-netrate -c ltc`     | same, for an LTC node                         |
+| `mmnode-netrate -c ltc`     | same, for a Litecoin node                     |
 | `mmnode-peerblocks`         | display realtime peer and block download info |
-| `mmnode-peerblocks -c bch`  | same, for a BCH node                          |
+| `mmnode-peerblocks -c bch`  | same, for a Bcash node                        |
 
 ### Running a full node node with an existing blockchain or partition
 
